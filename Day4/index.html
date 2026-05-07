@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display:flex;
+            align-items: center;
+            justify-content: center;
+            margin: 200px auto;
+        }
+        .container{
+            display:grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: 1fr 1fr 1fr;
+            
+        }
+        .child{
+            border:1px solid black;
+            width:300px;
+            height:200px;
+            line-height: 200px;
+            text-align: center;
+            
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="child">hello</div>
+        <div class="child">hello</div>
+        <div class="child">hello</div>
+        <div class="child">hello</div>        
+    </div>
+</body>
+</html>

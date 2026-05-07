@@ -1,0 +1,41 @@
+.container{
+    background-color: blue;
+    display: flex;
+    height: 200px;
+    
+    /*flex-direction: column-reverse;*/
+    /* row, column, row-reverse, column-reverse*/
+
+    /*flex-wrap: nowrap;
+    /*nowrap,wrap,wrap-reverse*/
+
+    /*flex-flow:column wrap-reverse;*/
+
+    /*justify-content: space-evenly;
+    center, flex-start, flex-end, space-around, space-between, space-evenly*/
+    
+    /*align-items: stretch;
+    /*normal, center, stretch, flex-start, flex-end, baseline*/
+
+    /*align-content: flex-start;
+    /*stretch, center, flex-start, flex-end, space-around, space-betweeen, space-evenly*/
+    
+}
+
+.container div{
+    background-color: aliceblue;
+    margin:20px;
+    padding: 20px;
+    height: 30px;     
+}
+.container1{
+    background-color: blue;
+    display: flex;
+    height: 200px;
+}
+.container1 div{
+    background-color: aliceblue;
+    margin:20px;
+    padding: 20px;
+    height: 30px;     
+}

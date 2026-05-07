@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <header>
+        <h1>HTML Form</h1><br>
+    </header>
+    <Main>
+    <form action="">
+        <fieldset>
+            <legend>Personal Detail</legend><br>
+        
+        <label for="name">Name: </label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required><br><br>
+
+        <label for="email">Email : </label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required><br><br>
+
+        <label for="password">Password: </label>
+        <input type="password" id="password" name="password" placeholder="Enter your password" required><br><br>
+
+        <label for="phone">Phone: </label>
+        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required><br><br>
+
+        <label for="birthday">Date of birth: </label>
+        <input type="date" id="birthday" name="birthday"  required><br><br>
+
+        <label for="Address">Address: </label>
+        <textarea name="adress" id="address" cols="25" rows="8" required>Enter your address...</textarea><br><br>
+
+        <label for="photo">Student Photo: </label>      
+        <input type="file" id="photo" name="photo" required ><br><br>
+
+        <label for="country">Country:</label>
+        <select id="country" name="country">
+            <option value="austria">Austria</option>
+            <option value="belgium">Belgium</option>
+            <option value="brazil">Brazil</option>
+            <option value="canada">Canada</option>
+            <option value="czechrepublic">Czech Republic</option>
+            <option value="Switzerland">Switzerland</option>
+            <option value="germany">Germany</option>
+            <option value="india">India</option>
+            <option value="japan">Japan</option>
+            <option value="Myanmar">Myanmar</option>
+            
+        </select><br><br>
+
+        <label for="gender">Gender: </label>      
+        <input type="radio" id="male" name="gender"  value="male" required>
+        <label for="male">Male: </label>
+        <input type="radio" id="female" name="gender"  value="female" required>
+        <label for="female">Female: </label>
+        <input type="radio" id="others" name="gender" value="others" required >
+        <label for="others">Others: </label><br><br>
+
+        <label for="language">Programming Language: </label>      
+        <input type="checkbox" id="laguage1" name="laguage1"  value="laguage1java" required>
+        <label for="laguage1">Java </label>
+        <input type="checkbox" id="laguage2" name="laguage2"  value="laguage2" required>
+        <label for="laguage2">JavaScript </label>
+        <input type="checkbox" id="laguage3" name="laguage3" value="laguage3" required >
+        <label for="laguage3">Python </label><br><br>
+
+        <button type="submit">OK</button>
+        <button type="reset">Cancel</button>
+    </fieldset>
+
+
+    </form>
+    </Main>
+</body>
+</html>
